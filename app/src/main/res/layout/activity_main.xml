@@ -8,66 +8,95 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
+
     <TextView
         android:id="@+id/NameLabel"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Name:" />
+        android:text="Name:"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"/>
+
 
     <EditText
         android:id="@+id/name_box"
-        android:layout_width="343dp"
-        android:layout_height="38dp"
-        android:layout_marginTop="4dp"
-        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter name"
+        android:inputType="textPersonName"
         app:layout_constraintStart_toEndOf="@id/NameLabel"
-        app:layout_constraintTop_toTopOf="parent"
-        tools:layout_editor_absoluteX="68dp" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/NameLabel"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="16dp"/>
+
+
+    <TextView
+        android:id="@+id/wordoneLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter word one:"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/NameLabel"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="32dp"/>
+
+    <EditText
+        android:id="@+id/word_one"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter first word"
+        android:inputType="text"
+        app:layout_constraintStart_toEndOf="@id/wordoneLabel"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/wordoneLabel"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="16dp"/>
 
     <TextView
         android:id="@+id/wordtwoLabel"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Enter word two : "
-        tools:layout_editor_absoluteX="-4dp"
-        tools:layout_editor_absoluteY="120dp" />
+        android:text="Enter word two:"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/wordoneLabel"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="32dp"/>
 
     <EditText
         android:id="@+id/word_two"
-        android:layout_width="298dp"
-        android:layout_height="53dp"
-        tools:layout_editor_absoluteX="113dp"
-        tools:layout_editor_absoluteY="109dp" />
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter second word"
+        android:inputType="text"
+        app:layout_constraintStart_toEndOf="@id/wordtwoLabel"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/wordtwoLabel"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="16dp"/>
 
     <Button
         android:id="@+id/compareButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="SUBMIT"
-        tools:layout_editor_absoluteX="80dp"
-        tools:layout_editor_absoluteY="184dp" />
+        app:layout_constraintTop_toBottomOf="@id/word_two"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="32dp"/>
 
     <Button
         android:id="@+id/nameButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Submit names"
-        tools:layout_editor_absoluteX="245dp"
-        tools:layout_editor_absoluteY="184dp" />
-
-    <TextView
-        android:id="@+id/wordoneLabel"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Enter word one :"
-        tools:layout_editor_absoluteX="0dp"
-        tools:layout_editor_absoluteY="60dp" />
-
-    <EditText
-        android:id="@+id/word_one"
-        android:layout_width="295dp"
-        android:layout_height="28dp"
-        tools:layout_editor_absoluteX="114dp"
-        tools:layout_editor_absoluteY="66dp" />
+        android:text="Submit name"
+        app:layout_constraintTop_toTopOf="@id/compareButton"
+        app:layout_constraintStart_toEndOf="@id/compareButton"
+        android:layout_marginStart="16dp"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

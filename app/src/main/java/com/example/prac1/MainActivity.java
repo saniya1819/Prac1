@@ -45,6 +45,10 @@ public class MainActivity extends AppCompatActivity {
                 if (text1.equals(text2)) {
                     txt1.setText("Same");
                 }
+                else{
+                    txt1.setText(" not Same");
+                }
+
             }
         });
 
